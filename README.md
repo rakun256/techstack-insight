@@ -3,6 +3,8 @@
 A multi-source job market analysis system that collects, processes, and analyzes software job postings to identify the most in-demand technologies.
 
 ---
+## Emre Uslu - Team 14
+---
 
 ## 🚀 Overview
 
